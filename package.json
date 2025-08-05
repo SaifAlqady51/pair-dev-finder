@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "db:push": "drizzle-kit push --force=true",
     "db:generate": "drizzle-kit generate ",
@@ -13,7 +13,7 @@
     "db:studio": "npx drizzle-kit studio",
     "email": "email dev --port 3600",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
+    "build-storybook": "node init && storybook build",
     "test": "jest",
     "test:watch": "jest --watch",
     "cypress:open": "cypress open"
